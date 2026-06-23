@@ -15,16 +15,15 @@ The purpose of this repository is to strengthen my understanding of:
 
 ## Repository Structure
 
-```text
-data-visualization-practice/
-│
+data_visualization/
 ├── Matplotlib.ipynb
 ├── Matrix_Plot.ipynb
 ├── Plot_Types.ipynb
 ├── plotly_cufflinks.ipynb
-├── images/
-└── README.md
-```
+└── project/
+    ├── IPL.csv
+    ├── ipl_2008_2024_complete.csv
+    └── ipl_analysis.ipynb
 
 ## Topics Covered
 
