@@ -1,0 +1,77 @@
+# Data Visualization Practice
+
+This repository contains my learning and practice work in Data Visualization using Python. The notebooks demonstrate various plotting techniques, chart types, and visualization libraries commonly used in Data Science.
+
+## Overview
+
+The purpose of this repository is to strengthen my understanding of:
+
+- Data Visualization Fundamentals
+- Matplotlib
+- Plotly
+- Cufflinks
+- Different Plot Types
+- Data Exploration and Analysis
+
+## Repository Structure
+
+```text
+data-visualization-practice/
+│
+├── Matplotlib.ipynb
+├── Matrix_Plot.ipynb
+├── Plot_Types.ipynb
+├── plotly_cufflinks.ipynb
+├── images/
+└── README.md
+```
+
+## Topics Covered
+
+### Matplotlib
+- Line Plots
+- Scatter Plots
+- Bar Charts
+- Histograms
+- Figure Customization
+- Labels and Titles
+
+### Matrix Plots
+- Heatmaps
+- Correlation Visualization
+- Matrix-based Data Representation
+
+### Plot Types
+- Distribution Plots
+- Categorical Plots
+- Statistical Visualizations
+- Comparative Charts
+
+
+
+## Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Plotly
+- Cufflinks
+- Jupyter Notebook
+
+
+## Learning Objectives
+
+- Understand visualization best practices
+- Explore different chart types
+- Build skills required for Data Analysis and Data Science
+- Learn both static and interactive plotting libraries
+
+
+
+## Future Improvements
+
+- Advanced Plotly Dashboards
+- Statistical Visualizations
+- Real-world Dataset Analysis
+- Data Storytelling Projects
